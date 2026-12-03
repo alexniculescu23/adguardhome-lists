@@ -1,0 +1,31 @@
+name: Update AdGuard Home lists
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-lists:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Install HostlistCompiler
+        run: npm install --global @adguard/hostlist-compiler@3.0.0
+
+      - name: Build and publish lists
+        run: |
+          git config --local user.name 'github-actions[bot]'
+          git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          bash ./build-and-publish.sh
+
