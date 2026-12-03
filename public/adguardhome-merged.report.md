@@ -1,11 +1,11 @@
 # AdGuardHome merged list report
 
-Compiled at: `2026-12-03T10:19:33.924Z`
+Compiled at: `2026-12-03T10:44:04.713Z`
 
 ## Output
 
-- Latest merged file: `/home/aniculescu/projects/adguardhome-lists/dist/merged-latest.txt`
-- Stamped merged file: `/home/aniculescu/projects/adguardhome-lists/dist/merged-2026-12-03T10-19-33-924Z.txt`
+- Latest merged file: `/home/runner/work/adguardhome-lists/adguardhome-lists/dist/merged-latest.txt`
+- Stamped merged file: `/home/runner/work/adguardhome-lists/adguardhome-lists/dist/merged-2026-12-03T10-44-04-713Z.txt`
 - Output bytes: **19,574,228**
 - Output non-comment rules: **870,122**
 - Output unique textual rules: **870,122**

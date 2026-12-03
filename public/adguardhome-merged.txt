@@ -1,11 +1,11 @@
 !
 ! Title: Alex AdGuardHome Merged DNS Security List
 ! Description: Merged local build for AdGuard Home. Aggressive profile with ads, tracking, malware, phishing and threat intelligence lists.
-Generated: 2026-12-03T10:19:33.924Z
-! Version: 1.0.0-2026-12-03T10-19-33-924Z
+Generated: 2026-12-03T10:44:04.713Z
+! Version: 1.0.0-2026-12-03T10-44-04-713Z
 ! Homepage: https://github.com/alexniculescu23/adguardhome-lists
 ! License: mixed
-! Last modified: 2026-12-03T10:20:16.777Z
+! Last modified: 2026-12-03T10:44:49.051Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
