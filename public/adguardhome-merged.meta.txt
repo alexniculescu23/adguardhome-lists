@@ -1,7 +1,7 @@
-compiled_at_utc=2026-12-04T13:48:49Z
+compiled_at_utc=2026-12-05T12:11:10Z
 profile=medium
 sources_file=sources.json
 merged_source=dist/merged-latest.txt
-bytes=19555843
-lines=868461
-sha256=120831befea6a3408699be93eafe2f781ae618cd455164d57de38275e7e0a471
+bytes=19732453
+lines=876930
+sha256=3fb8ca7fcd21545464d248aba8c3f77ca65ade2f23381405fe75c6967fdbc457
