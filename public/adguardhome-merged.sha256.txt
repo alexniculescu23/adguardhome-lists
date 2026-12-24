@@ -1,1 +1,1 @@
-1cf73c50a8af9f9550b190c8ab0d1250f1532d7cb24affc4e02578816b3a6d8c  public/adguardhome-merged.txt
+60b745f91a6aed84c11f8ca973a5883758dcee69f727b1a04da26765e2d4a891  public/adguardhome-merged.txt
