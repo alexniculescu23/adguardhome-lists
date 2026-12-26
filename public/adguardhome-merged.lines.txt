@@ -1,1 +1,1 @@
-810680 public/adguardhome-merged.txt
+819877 public/adguardhome-merged.txt
