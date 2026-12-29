@@ -1,26 +1,26 @@
 # AdGuardHome merged list report
 
-Compiled at: `2026-12-28T11:46:26.417Z`
+Compiled at: `2026-12-29T11:14:48.087Z`
 
 ## Output
 
 - Latest merged file: `/home/runner/work/adguardhome-lists/adguardhome-lists/dist/merged-latest.txt`
-- Stamped merged file: `/home/runner/work/adguardhome-lists/adguardhome-lists/dist/merged-2026-12-28T11-46-26-417Z.txt`
-- Output bytes: **18,425,999**
-- Output non-comment rules: **817,874**
-- Output unique textual rules: **817,874**
-- Output normalized domains: **815,604**
+- Stamped merged file: `/home/runner/work/adguardhome-lists/adguardhome-lists/dist/merged-2026-12-29T11-14-48-087Z.txt`
+- Output bytes: **18,457,233**
+- Output non-comment rules: **817,940**
+- Output unique textual rules: **817,940**
+- Output normalized domains: **815,671**
 
 ## Input summary before HostlistCompiler
 
 - Sources: **20**
-- Raw non-comment rules: **1,486,697**
-- Sum of unique textual rules per source: **1,486,696**
-- Global unique textual rules: **1,039,855**
-- Duplicate textual entries across sources: **446,841** (30.06%)
-- Sum of normalized domains per source: **1,484,543**
-- Global unique normalized domains: **925,777**
-- Duplicate normalized-domain entries across sources: **558,766** (37.64%)
+- Raw non-comment rules: **1,488,294**
+- Sum of unique textual rules per source: **1,488,293**
+- Global unique textual rules: **1,039,648**
+- Duplicate textual entries across sources: **448,645** (30.14%)
+- Sum of normalized domains per source: **1,486,141**
+- Global unique normalized domains: **925,715**
+- Duplicate normalized-domain entries across sources: **560,426** (37.71%)
 
 ## List usefulness
 
@@ -28,59 +28,59 @@ Sorted by unique normalized domains contributed.
 
 ### HaGeZi Threat Intelligence Feeds
 
-- Raw rules: **259,918**
-- Normalized domains: **259,918**
-- Unique domains contributed: **153,117** (58.91%)
-- Overlap with other lists: **106,801** (41.09%)
+- Raw rules: **257,752**
+- Normalized domains: **257,752**
+- Unique domains contributed: **151,193** (58.66%)
+- Overlap with other lists: **106,559** (41.34%)
 
 ### HaGeZi Pro++
 
-- Raw rules: **280,039**
-- Normalized domains: **280,039**
-- Unique domains contributed: **102,973** (36.77%)
-- Overlap with other lists: **177,066** (63.23%)
+- Raw rules: **281,897**
+- Normalized domains: **281,897**
+- Unique domains contributed: **103,226** (36.62%)
+- Overlap with other lists: **178,671** (63.38%)
 
 ### Phishing Army
 
-- Raw rules: **146,959**
-- Normalized domains: **146,959**
-- Unique domains contributed: **66,860** (45.50%)
-- Overlap with other lists: **80,099** (54.50%)
+- Raw rules: **146,976**
+- Normalized domains: **146,976**
+- Unique domains contributed: **67,309** (45.80%)
+- Overlap with other lists: **79,667** (54.20%)
 
 ### AdGuard DNS filter
 
-- Raw rules: **210,297**
-- Normalized domains: **209,520**
-- Unique domains contributed: **55,252** (26.37%)
-- Overlap with other lists: **154,268** (73.63%)
+- Raw rules: **212,257**
+- Normalized domains: **211,481**
+- Unique domains contributed: **55,464** (26.23%)
+- Overlap with other lists: **156,017** (73.77%)
 
 ### ShadowWhisperer Tracking List
 
 - Raw rules: **132,648**
 - Normalized domains: **132,648**
-- Unique domains contributed: **52,813** (39.81%)
-- Overlap with other lists: **79,835** (60.19%)
+- Unique domains contributed: **52,701** (39.73%)
+- Overlap with other lists: **79,947** (60.27%)
 
 ### Steven Black hosts
 
-- Raw rules: **86,048**
-- Normalized domains: **86,048**
-- Unique domains contributed: **48,138** (55.94%)
-- Overlap with other lists: **37,910** (44.06%)
+- Raw rules: **85,523**
+- Normalized domains: **85,523**
+- Unique domains contributed: **47,898** (56.01%)
+- Overlap with other lists: **37,625** (43.99%)
 
 ### 1Hosts Lite
 
 - Raw rules: **102,241**
 - Normalized domains: **102,241**
-- Unique domains contributed: **40,896** (40.00%)
-- Overlap with other lists: **61,345** (60.00%)
+- Unique domains contributed: **40,839** (39.94%)
+- Overlap with other lists: **61,402** (60.06%)
 
 ### OISD Blocklist Big
 
-- Raw rules: **219,372**
-- Normalized domains: **219,372**
-- Unique domains contributed: **25,532** (11.64%)
-- Overlap with other lists: **193,840** (88.36%)
+- Raw rules: **219,794**
+- Normalized domains: **219,794**
+- Unique domains contributed: **25,543** (11.62%)
+- Overlap with other lists: **194,251** (88.38%)
 
 ### The Big List of Hacked Malware Web Sites
 
@@ -91,17 +91,17 @@ Sorted by unique normalized domains contributed.
 
 ### HaGeZi URL Shortener
 
-- Raw rules: **9,361**
-- Normalized domains: **9,361**
-- Unique domains contributed: **7,460** (79.69%)
-- Overlap with other lists: **1,901** (20.31%)
+- Raw rules: **9,354**
+- Normalized domains: **9,354**
+- Unique domains contributed: **7,453** (79.68%)
+- Overlap with other lists: **1,901** (20.32%)
 
 ### Dandelion Sprout's Anti-Malware List
 
 - Raw rules: **12,544**
 - Normalized domains: **12,142**
-- Unique domains contributed: **4,614** (38.00%)
-- Overlap with other lists: **7,528** (62.00%)
+- Unique domains contributed: **4,621** (38.06%)
+- Overlap with other lists: **7,521** (61.94%)
 
 ### GoodbyeAds Spotify AdBlock
 
@@ -119,10 +119,10 @@ Sorted by unique normalized domains contributed.
 
 ### Malicious URL Blocklist URLHaus
 
-- Raw rules: **3,079**
-- Normalized domains: **3,079**
-- Unique domains contributed: **924** (30.01%)
-- Overlap with other lists: **2,155** (69.99%)
+- Raw rules: **3,099**
+- Normalized domains: **3,099**
+- Unique domains contributed: **922** (29.75%)
+- Overlap with other lists: **2,177** (70.25%)
 
 ### HaGeZi Badware Hoster Blocklist
 
@@ -138,19 +138,19 @@ Sorted by unique normalized domains contributed.
 - Unique domains contributed: **370** (82.04%)
 - Overlap with other lists: **81** (17.96%)
 
+### AWAvenue Ads Rule
+
+- Raw rules: **950**
+- Normalized domains: **946**
+- Unique domains contributed: **189** (19.98%)
+- Overlap with other lists: **757** (80.02%)
+
 ### NoCoin Filter List
 
 - Raw rules: **312**
 - Normalized domains: **312**
-- Unique domains contributed: **179** (57.37%)
-- Overlap with other lists: **133** (42.63%)
-
-### AWAvenue Ads Rule
-
-- Raw rules: **932**
-- Normalized domains: **928**
-- Unique domains contributed: **176** (18.97%)
-- Overlap with other lists: **752** (81.03%)
+- Unique domains contributed: **180** (57.69%)
+- Overlap with other lists: **132** (42.31%)
 
 ### AdGuard DNS Popup Hosts filter
 
@@ -169,6 +169,7 @@ Sorted by unique normalized domains contributed.
 
 ## Top duplicate normalized domains
 
+- 8x `yip.su`
 - 7x `2no.co`
 - 7x `aboveboardcomplicate.com`
 - 7x `acceptablefabric.com`
@@ -198,7 +199,6 @@ Sorted by unique normalized domains contributed.
 - 7x `iot-logser.realme.com`
 - 7x `log.pinterest.com`
 - 7x `metrics.icloud.com`
-- 7x `metrics.mzstatic.com`
 
 ## Notes
 
